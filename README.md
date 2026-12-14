@@ -4,6 +4,8 @@ Bridges Slack into Discord so I can read and reply to all my Slack workspaces fr
 
 Each Slack workspace becomes a Discord category, and each channel or DM becomes a Discord channel. Messages I send in Discord go out to Slack as me.
 
+![A Slack message showing up in Discord](docs/screenshot.png)
+
 ```
 uv run python -m slackcord.tokens   # grab Slack session from the desktop app (macOS)
 uv run python -m slackcord          # run the bridge
