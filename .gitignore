@@ -1,0 +1,17 @@
+# private: tokens, Slack session, server details, my channel list
+config.json
+creds.json
+bridged.json
+.env
+
+# runtime state
+*.db
+*.db-*
+*.log
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+.DS_Store

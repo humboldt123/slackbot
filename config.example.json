@@ -1,0 +1,5 @@
+{
+  "discord_token": "your Discord bot token",
+  "discord_guild_id": "your Discord server id",
+  "reauth_hint": "optional: the command to refresh creds.json on the server"
+}
